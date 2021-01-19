@@ -50,13 +50,11 @@ Before installing the main Cura dependencies, we must first install a few       
     $ git clone https://github.com/google/protobuf.git [PROTOBUF PATH]
     ```
     **Note:** This step assumes you have Git installed. If not, download and    install it from [here](https://git-scm.com/download/mac).
-2. After you've cloned the repository, make sure you switch to a branch using   at least version 3.5.0:
-    ```
-    $ git checkout v3.11.4
     ```
 3. Go to the repository directory, and create a build directory and switch to   it (there is already a `build` directory so we call ours `build-dir`):
     ```
     $ cd [PROTOBUF PATH]
+    $ git checkout v3.11.4
     $ mkdir build-dir && cd build-dir
     $ cmake ../cmake -Dprotobuf_BUILD_TESTS=OFF -DCMAKE_CXX_FLAGS=-fPIC
     ```
