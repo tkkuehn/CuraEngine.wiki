@@ -11,10 +11,10 @@
 
 ### Notes
 - These instructions are a work in progress and will be updated in the future.
-- These instructions use bracketed text in all-capitals to signify places where you should type your own information. For example, a path might be written as:  `~/[USERNAME]` or `[PATH TO CURA REPO]` and should have the text (including     brackets) be replaced.
+- These instructions use bracketed text in all-capitals to signify places where you should type your own information. For example, a path might be written as:  `~/[USERNAME]` or `[PATH TO CURA REPO]` and should have the text (including brackets) be replaced.
 
 ## Additional Dependencies
-Before installing the main Cura dependencies, we must first install a few       additional dependencies.
+Before installing the main Cura dependencies, we must first install a few additional dependencies.
 
 1. To install, run the following commands in the Terminal:
     ```
@@ -30,7 +30,7 @@ Before installing the main Cura dependencies, we must first install a few       
     ```
     $ pip3 uninstall sip
     ```
-1. Download SIP 4.19.2+ [here](https://www.riverbankcomputing.com/software/sip/ download) or [here](https://pypi.python.org/pypi/SIP/4.19#downloads).
+1. Download SIP 4.19.2+ [here](https://www.riverbankcomputing.com/software/sip/download) or [here](https://pypi.python.org/pypi/SIP/4.19#downloads).
 2. Extract the archive.
 3. In the Terminal, navigate to the extracted folder:
     ```
@@ -44,14 +44,14 @@ Before installing the main Cura dependencies, we must first install a few       
     ```
 
 ## protobuf
-1. Clone the `protobuf` repository to a directory of your choosing (replace     `[PROTOBUF PATH]`). On Ubuntu, suggested location for user programs is in /usr/ lib/, i.e. /usr/lib/protobuf/.  :
+1. Clone the `protobuf` repository to a directory of your choosing (replace `[PROTOBUF PATH]`). On Ubuntu, suggested location for user programs is in /usr/lib/, i.e. /usr/lib/protobuf/.  :
     ```
     $ mkdir [PROTOBUF PATH]
     $ git clone https://github.com/google/protobuf.git [PROTOBUF PATH]
     ```
-    **Note:** This step assumes you have Git installed. If not, download and    install it from [here](https://git-scm.com/download/mac).
+    **Note:** This step assumes you have Git installed. If not, download and install it from [here](https://git-scm.com/download/mac).
     ```
-3. Go to the repository directory, and create a build directory and switch to   it (there is already a `build` directory so we call ours `build-dir`):
+3. Go to the repository directory, and create a build directory and switch to it (there is already a `build` directory so we call ours `build-dir`):
     ```
     $ cd [PROTOBUF PATH]
     $ git checkout v3.11.4
@@ -74,7 +74,7 @@ OR
     ```
 
 ## Arcus
-1. Clone the `libArcus` repository to a directory of your choosing (replace     `[LIBARCUS PATH]`):
+1. Clone the `libArcus` repository to a directory of your choosing (replace `[LIBARCUS PATH]`):
     ```
     $ git clone https://github.com/Ultimaker/libArcus.git [LIBARCUS PATH]
     ```
@@ -90,11 +90,11 @@ OR
     $ make -j4
     $ sudo make install
     ```
-**Note:** if you are using virtual environments make sure to replace            `[WORKSPACE]` with the path where your `pyenv` virtual environments are, and    `[VIRTUALENV]` with the current virtual environment.
+**Note:** if you are using virtual environments make sure to replace `[WORKSPACE]` with the path where your `pyenv` virtual environments are, and `[VIRTUALENV]` with the current virtual environment.
 
 4. Make sure you link Arcus to the Python 3.6 directory by running:
     ```
-    $ sudo ln -s /usr/local/lib/python3/dist-packages/Arcus.so /usr/local/lib/  python3.6/dist-packages/Arcus.so
+    $ sudo ln -s /usr/local/lib/python3/dist-packages/Arcus.so /usr/local/lib/python3.6/dist-packages/Arcus.so
     ```
 
 ## Savitar
@@ -110,7 +110,7 @@ OR
     ```
 3. Configure and build `libSavitar` using the following commands:
     ```
-    $ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$VIRTUAL_ENV -    DCMAKE_PREFIX_PATH=$VIRTUAL_ENV -DBUILD_STATIC=ON -DBUILD_PYTHON=ON -           DBUILD_EXAMPLES=OFF ..
+    $ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$VIRTUAL_ENV -DCMAKE_PREFIX_PATH=$VIRTUAL_ENV -DBUILD_STATIC=ON -DBUILD_PYTHON=ON -DBUILD_EXAMPLES=OFF ..
     $ make -j4
     $ sudo make install
     ```
@@ -126,19 +126,19 @@ OR
     $ git checkout 4.4.1
     $ mkdir build && cd build
     ```
-3. Configure and build `libCharon` using the following commands. We'll use pip3 to install the library to prevent file ownership problems associated with a     `sudo make install`:
+3. Configure and build `libCharon` using the following commands. We'll use pip3 to install the library to prevent file ownership problems associated with a  `sudo make install`:
     ```
-    $ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$VIRTUAL_ENV -    DCMAKE_PREFIX_PATH=$VIRTUAL_ENV ..
+    $ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$VIRTUAL_ENV -DCMAKE_PREFIX_PATH=$VIRTUAL_ENV ..
     $ make -j4
     $ pip3 install ..
     ```
 
 ## CuraEngine
-1. Clone the tkkuehn `CuraEngine` repository to a directory of your choosing    (replace `[CURAENGINE PATH]`):
+1. Clone the tkkuehn `CuraEngine` repository to a directory of your choosing (replace `[CURAENGINE PATH]`):
     ```
     $ git clone https://github.com/tkkuehn/CuraEngine.git [CURAENGINE PATH]
     ```
-2. Go to the repository directory, and create a build directory and switch to   it:
+2. Go to the repository directory, and create a build directory and switch to it:
     ```
     $ cd [CURAENGINE PATH]
     $ git checkout 092eda8
@@ -152,7 +152,7 @@ OR
     ```
 
 ## Cura & Uranium
-1. Clone the `Cura`, `Uranium`, and `fdm_materials` repositories to directories of your choosing (replace `[CURA PATH]`, `[URANIUM PATH]`, and `[FDM_MATERIALS  PATH]`):
+1. Clone the `Cura`, `Uranium`, and `fdm_materials` repositories to directories of your choosing (replace `[CURA PATH]`, `[URANIUM PATH]`, and `[FDM_MATERIALS PATH]`):
     ```
     $ git clone https://github.com/tkkuehn/Cura.git [CURA PATH]
     $ git clone https://github.com/Ultimaker/Uranium.git [URANIUM PATH]
