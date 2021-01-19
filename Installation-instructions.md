@@ -52,7 +52,7 @@ Before installing the main Cura dependencies, we must first install a few       
     **Note:** This step assumes you have Git installed. If not, download and    install it from [here](https://git-scm.com/download/mac).
 2. After you've cloned the repository, make sure you switch to a branch using   at least version 3.5.0:
     ```
-    $ git checkout 3.11.4
+    $ git checkout v3.11.4
     ```
 3. Go to the repository directory, and create a build directory and switch to   it (there is already a `build` directory so we call ours `build-dir`):
     ```
