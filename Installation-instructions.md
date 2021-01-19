@@ -49,8 +49,6 @@ Before installing the main Cura dependencies, we must first install a few additi
     $ mkdir [PROTOBUF PATH]
     $ git clone https://github.com/google/protobuf.git [PROTOBUF PATH]
     ```
-    **Note:** This step assumes you have Git installed. If not, download and install it from [here](https://git-scm.com/download/mac).
-    ```
 3. Go to the repository directory, and create a build directory and switch to it (there is already a `build` directory so we call ours `build-dir`):
     ```
     $ cd [PROTOBUF PATH]
